@@ -96,3 +96,4 @@ echo "studentA: VM tudorbichis2"
 (( bogus == 0 ))
 
 	echo "Ex 5 lab6 git. Modificat de Ianos"
+echo "Studentul A: Modificat de Daniel Moldovan"
